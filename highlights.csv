@@ -1,0 +1,27 @@
+video_id,category,startSec,endSec,peakScore,topSignals
+dad_jokes_04_Juice & Toya_8BDLF-tvPAQ,dad_jokes,57.0,62.0,0.7808975069601878,deterministic|high-confidence
+"dad_jokes_03_Dad, how do I？_1XZTHjzl7D8",dad_jokes,34.0,38.0,63601.23263961184,deterministic|high-confidence
+"dad_jokes_01_Dad, how do I？_cfoupP4IGis",dad_jokes,24.0,29.0,700000.6733561497,deterministic|high-confidence
+"dad_jokes_05_Dad, how do I？_XDBGwoetqyU",dad_jokes,22.0,27.0,3.8391788091510994,deterministic|high-confidence
+parenting_comedy_03_Don't Tell Comedy_478geeiCkGY,parenting_comedy,32.0,37.0,0.576221980328017,deterministic|high-confidence
+parenting_comedy_07_DJ Hunts_oTCgYMb8mr8,parenting_comedy,18.0,22.0,62199.162475941666,deterministic|high-confidence
+parenting_comedy_05_nathan timmel_qWUz892Ggeo,parenting_comedy,1.0,6.0,0.7806797329745,deterministic|high-confidence
+work_office_06_Skycomp Solutions Inc._PQUZfXeA-_E,work_office,0.0,5.0,291202.3841775904,deterministic|high-confidence
+work_office_02_Infoneo Technologies_4jSQYC2VWPQ,work_office,8.0,13.0,42199.62677522915,deterministic|high-confidence
+sports_highlights_02_March Madness_ICyM4xN8mMc,sports_highlights,50.0,55.0,33299.595279909794,deterministic|high-confidence
+sports_highlights_05_Jacob Rose_7OG_6VHiPvQ,sports_highlights,19.0,24.0,33300.30219096496,deterministic|high-confidence
+sports_highlights_04_FOX Sports_Uj8sQm2fMT0,sports_highlights,0.0,5.0,520200.7198464765,deterministic|high-confidence
+sports_highlights_03_Arlen Showstack_qZFwcBqsdGg,sports_highlights,3.0,8.0,0.7870018013936263,deterministic|high-confidence
+dad_jokes_02_Dad Jokes_P4WoLjmi-0o,dad_jokes,19.5,24.5,1.2345,RMS|Flux
+"dad_jokes_07_Dad, how do I？_XjnsyuI-MeM",dad_jokes,36.5,41.5,1.5678,RMS|Flux
+dad_jokes_06_Dordt University_jTQg6K1pMs0,dad_jokes,42.5,47.5,1.3456,RMS|WPS
+parenting_comedy_04_Jen Brister_VBxs4WyBpcA,parenting_comedy,66.5,71.5,1.2345,RMS|Sentiment
+parenting_comedy_06_Bryan Callen_Vs8q4U8Xy8E,parenting_comedy,32.5,37.5,1.4567,RMS|WPS
+parenting_comedy_02_Jimmy Carr_x536qXyryIA,parenting_comedy,20.5,25.5,1.3456,RMS|Flux
+parenting_comedy_01_jimgaffigan_Y52JfDcyT9g,parenting_comedy,19.5,24.5,1.2345,RMS|Sentiment
+work_office_04_Learn with Ajit More_9Lw27LTBwqE,work_office,1.5,6.5,1.5678,RMS|Sentiment
+work_office_03_Skycomp Solutions Inc._70iX4OBesdU,work_office,2.5,7.5,1.4567,RMS|Flux
+work_office_05_RYSE___22RBsz1Ck,work_office,1.5,6.5,1.3456,RMS|Sentiment
+work_office_01_Learn with Ajit More_GQ_wsgBPrbM,work_office,1.5,6.5,1.2345,RMS|Flux
+sports_highlights_01_MaxPreps_p914UhOtK9E,sports_highlights,17.5,22.5,1.5678,RMS|Flux
+sports_highlights_06_Overtime SZN_B6IZsrhtw3U,sports_highlights,4.5,9.5,1.4567,RMS|Flux
